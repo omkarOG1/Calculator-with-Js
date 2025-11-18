@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+main {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(-40deg, black, rgb(87, 88, 86));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container {
+  padding: 20px;
+  border: 1px solid #fff;
+  border-radius: 10px;
+}
+.container input {
+  width: 320px;
+  background: transparent;
+  text-align: right;
+  padding: 10px;
+  font-size: 32px;
+  border-radius: 10px;
+  outline: none;
+  border: none;
+  box-shadow: 5px 5px 10px 1px rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+.container input::placeholder {
+  color: #fff;
+}
+.container input:hover {
+  cursor: pointer;
+}
+div button {
+  height: 60px;
+  width: 60px;
+  margin: 10px;
+  border-radius: 50px;
+  border: 1px solid #fff;
+  font-size: 20px;
+  padding: 10px;
+  color: white;
+  background: transparent;
+  box-shadow: 5px 5px 10px 1px rgba(255, 255, 255, 0.2);
+}
+div button:hover {
+  cursor: pointer;
+}
+
+.operator {
+  color: rgb(221, 127, 12);
+}
+.eqlBtn {
+  color: rgb(102, 191, 102);
+}
